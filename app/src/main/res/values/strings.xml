@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">KontenPR</string>
+    <string name="header_title">Penjadwalan Konten Optimal — PR &amp; Content Planner</string>
+    <string name="header_subtitle">Alur Kerja Perencanaan, Produksi, Publikasi, hingga Evaluasi Konten Kehumasan</string>
+    <string name="team_credit_title">Tim Penyusun Program Kehumasan</string>
+    <string name="team_member_1">Abdurrahman Farisy (1414425013)</string>
+    <string name="team_member_2">Abimanyu Akusara Fadilah (1414425051)</string>
+    <string name="team_member_3">Nauval AryoTama (1414425031)</string>
+</resources>

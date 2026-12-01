@@ -1,0 +1,6 @@
+{
+  "name": "KontenPR",
+  "description": "Aplikasi perencanaan, penjadwalan, produksi, publikasi, hingga evaluasi konten kehumasan berdasarkan alur kerja Program Kehumasan: Penjadwalan Konten Optimal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
